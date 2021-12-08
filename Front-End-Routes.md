@@ -1,5 +1,3 @@
-# Client-side Routes
-
 # Root Routes
 - ### Home page
     - This is the landing page. It displays a set of stories and topics. It also has call to actions for sign-up and log-in
